@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://github.com/file-bricks/SoftwareCenter/releases"><img src="https://img.shields.io/badge/Release-v1.2.1-blue.svg" alt="Latest Release"></a>
-  <a href="https://github.com/file-bricks/LaunchBoards/actions"><img src="https://img.shields.io/badge/CI-Passing-brightgreen.svg" alt="CI Status"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Pointer--Docs-v1.2.1-blue.svg" alt="Pointer documentation v1.2.1"></a>
+  <a href="https://github.com/file-bricks/LaunchBoards/actions/workflows/ci.yml"><img src="https://github.com/file-bricks/LaunchBoards/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI Status"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-3776AB.svg?logo=python&logoColor=white" alt="Python 3.10 | 3.11 | 3.12 | 3.13"></a>
   <a href="https://doc.qt.io/qtforpython-6/"><img src="https://img.shields.io/badge/UI-PySide6%20(Qt%206)-41CD52.svg?logo=qt&logoColor=white" alt="PySide6 UI"></a>
   <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows&logoColor=white" alt="Platform: Windows"></a>
@@ -275,6 +275,7 @@ This repository (`file-bricks/LaunchBoards`) is maintained as an official brandi
 - **Issues & Bug Reports:** Please open issues under SoftwareCenter and tag with `[LaunchBoards]`.
 - **Pull Requests:** Submit PRs against `file-bricks/SoftwareCenter`.
 - **Translations:** Maintained via `manage_translations.py` and `locales/` in the canonical repository.
+- **Guides in 11 languages:** The canonical repository ships the user guide in eleven languages: [English](https://github.com/file-bricks/SoftwareCenter/blob/master/README.md) · [Deutsch](https://github.com/file-bricks/SoftwareCenter/blob/master/README_de.md) · [Español](https://github.com/file-bricks/SoftwareCenter/blob/master/README.es.md) · [简体中文](https://github.com/file-bricks/SoftwareCenter/blob/master/README_zh.md) · [日本語](https://github.com/file-bricks/SoftwareCenter/blob/master/README_ja.md) · [Русский](https://github.com/file-bricks/SoftwareCenter/blob/master/README_ru.md) · [Français](https://github.com/file-bricks/SoftwareCenter/blob/master/README_fr.md) · [हिन्दी](https://github.com/file-bricks/SoftwareCenter/blob/master/README_hi.md) · [العربية](https://github.com/file-bricks/SoftwareCenter/blob/master/README_ar.md) · [বাংলা](https://github.com/file-bricks/SoftwareCenter/blob/master/README_bn.md) · [Português](https://github.com/file-bricks/SoftwareCenter/blob/master/README_pt.md).
 
 ---
 
